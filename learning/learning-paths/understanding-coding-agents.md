@@ -13,6 +13,7 @@ How coding agents use context, tools, and feedback, and how to assess their work
 
 ## 2. Picture the whole system
 
+- [Why AI Is Actually Intelligent — Odd Hours Lab](../../foundations/agent-loops-and-autonomy/README.md#why-ai-is-actually-intelligent) — a roughly 15-minute conceptual bridge from language models to learned skills; watch before exploring how an agent uses those capabilities.
 - [How agents work](../../foundations/agent-loops-and-autonomy/how-agents-work.md) — the model, runtime, tools, environment, and action loop.
 
 ## 3. Understand what the agent can see

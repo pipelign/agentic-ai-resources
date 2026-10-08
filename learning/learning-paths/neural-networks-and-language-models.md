@@ -29,6 +29,7 @@ How models learn, generate responses, and work through problems.
 
 ## 5. How a model participates in an agent
 
+- [Why AI Is Actually Intelligent — Odd Hours Lab](../../foundations/agent-loops-and-autonomy/README.md#why-ai-is-actually-intelligent) — a roughly 15-minute conceptual overview connecting text prediction, learned representations, and reinforcement learning to the capabilities underlying agentic intelligence.
 - [How agents work](../../foundations/agent-loops-and-autonomy/how-agents-work.md) — the runtime, tools, and feedback around a model.
 
 ## Explore embeddings and retrieval
